@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="calculator.css">
+    <script src="calculator.js"></script>
+    <title>Calculator</title>
+</head>
+<body>
+    <section class="container">
+    <h1>Calculadora</h1>
+    <p id="resultado"></p>
+    <!--<input type="number" id="resultado">-->
+    <div class="areas">
+        <button class="cancelar" onclick="clean()">C</button>
+        <button class="seta" onclick="back()"><</button>
+        <button class="divisao" onclick="insert('/')">/</button>
+        <button class="multiplicacao" onclick="insert('*')">x</button>
+        <button class="soma" onclick="insert('+')">+</button>
+        <button class="subtracao" onclick="insert('-')">-</button>
+        <button class="nove" onclick="insert('9')">9</button>
+        <button class="oito" onclick="insert('8')">8</button>
+        <button class="sete" onclick="insert('7')">7</button>
+        <button class="seis" onclick="insert('6')">6</button>
+        <button class="cinco" onclick="insert('5')">5</button>
+        <button class="quatro" onclick="insert('4')">4</button>
+        <button class="tres" onclick="insert('3')">3</button>
+        <button class="dois" onclick="insert('2')">2</button>
+        <button class="um" onclick="insert('1')">1</button>
+        <button class="z" onclick="insert('0')">0</button>
+        <button class="virgula" onclick="insert('.')">.</button>
+        <button class="igual" onclick="calcular()">=</button>
+    </div>
+    </section>
+</body>
+</html>
